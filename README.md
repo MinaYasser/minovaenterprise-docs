@@ -4,7 +4,7 @@
 
 # Minova Enterprise — Corporate Portal & Management Hub
 
-**Full-stack corporate platform, interactive portfolio showcase, bilingual engineering blog (75 articles), AI assistant, WhatsApp gateway, and Super Admin command center.**
+**Full-stack corporate platform, interactive portfolio showcase, trilingual engineering blog (100 articles EN/IT/AR), 24 service & city SEO pages, 3 video watch pages, AI assistant, WhatsApp gateway, and Super Admin command center.**
 
 [![Website](https://img.shields.io/badge/Live_Site-minovaenterprise.com-0B57D0?style=for-the-badge)](https://minovaenterprise.com)
 [![Stack](https://img.shields.io/badge/Stack-React_19_%7C_Node.js_%7C_SQL_Server-07182B?style=for-the-badge)](#technology-stack)
@@ -23,10 +23,13 @@
 **Minova Enterprise** is a software engineering and digital transformation company specializing in custom corporate websites, Cloud SaaS platforms, ERP & POS systems, enterprise IT infrastructure (ITSM/ITOM), AI workflow automation, and performance-driven digital marketing across **Egypt, GCC, and international markets**.
 
 - **Live Website (English Default):** [minovaenterprise.com](https://minovaenterprise.com)
+- **Italian Version:** [minovaenterprise.com/?lang=it](https://minovaenterprise.com/?lang=it)
 - **Arabic RTL Version:** [minovaenterprise.com/?lang=ar](https://minovaenterprise.com/?lang=ar)
+- **Official Profiles:** [LinkedIn](https://www.linkedin.com/company/135264870/) · [Clutch](https://clutch.co/profile/minova-enterprise) · [The Manifest](https://themanifest.com/company/minova-enterprise) · [Google Business Profile](https://g.page/r/CQF4rS9V8qNNEBI) · [Review on Google](https://g.page/r/CQF4rS9V8qNNEBI/review)
+- **Service & City Hubs (EN / IT / AR):** [Corporate Websites](https://minovaenterprise.com/corporate-websites) · [Custom Software](https://minovaenterprise.com/custom-software) · [ERP & POS](https://minovaenterprise.com/erp-pos) · [Restaurant POS](https://minovaenterprise.com/restaurant-system) · [Clinic System](https://minovaenterprise.com/clinic-system) · [Digital Marketing](https://minovaenterprise.com/digital-marketing) · [Motion Graphics](https://minovaenterprise.com/motion-graphics) · [SEO & GEO](https://minovaenterprise.com/seo-geo) · [AI Automation](https://minovaenterprise.com/ai-automation) · [Cairo](https://minovaenterprise.com/cairo) · [Suez](https://minovaenterprise.com/suez) · [Alexandria](https://minovaenterprise.com/alexandria) · [Riyadh](https://minovaenterprise.com/riyadh) · [Dubai](https://minovaenterprise.com/dubai) · [Milan](https://minovaenterprise.com/milano) · [Rome](https://minovaenterprise.com/roma)
 - **Phone & WhatsApp:** `+20 120 535 0397`
 - **Email:** `info@minovaenterprise.com`
-- **Headquarters:** Suez & Cairo, Egypt
+- **Headquarters:** Suez, Egypt (serving Egypt, GCC, Italy, Europe, USA & worldwide)
 
 ---
 
@@ -52,7 +55,7 @@
 
 ### Engineering Blog, FAQ, Timeline & Contact
 
-| Engineering Blog (75 Bilingual Articles) | FAQ Page (`/faq`) |
+| Engineering Blog (100 Trilingual Articles) | FAQ Page (`/faq`) |
 | :---: | :---: |
 | ![Blogs](screenshots/12-desktop-blogs-en.png) | ![FAQ](screenshots/13-desktop-faq-en.png) |
 
@@ -85,9 +88,9 @@
    - **Google Gemini AI Chatbot:** Auto-detects Arabic/English, offers quick-reply chips, captures qualified leads, and supports **live human admin chat hijack**.
    - **Direct WhatsApp & Consultation Form:** Validated contact form with preset scope handoff from any section.
 
-4. **Engineering Blog (75 Bilingual Articles) & Legal Routes**
-   - Clean crawlable `/blogs` hub and `/blog/<slug>` routes containing **75 full EN/AR articles** with search, category filters, bookmarks, reading progress bar, copy-link, WhatsApp share, and `BlogPosting` JSON-LD schemas.
-   - Standalone `/faq`, `/privacy`, and `/terms` pages with `FAQPage` schema.
+4. **Engineering Blog (100 Trilingual Articles EN/IT/AR) & Legal Routes**
+   - Clean crawlable `/blogs` hub and `/blog/<slug>` routes containing **100 full EN/IT/AR articles** with search, category filters, bookmarks, reading progress bar, copy-link, WhatsApp share, Hub & Spoke service links, and `BlogPosting` JSON-LD schemas.
+   - Standalone `/faq`, `/privacy`, `/terms`, **24 service & city SEO landing pages**, and **3 dedicated video watch pages** (`/videos/3d-motion-graphics-promo`, `/videos/conversion-focused-video-ads`, `/videos/international-multilingual-media`).
 
 5. **Super Admin Command Center (`/admin` & `/superadmin`)**
    - Real-time **Live Visitor Monitor** (session duration, scroll depth, device/OS, geolocation, referrer, mouse coordinates, and action timeline).
